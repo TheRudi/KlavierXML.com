@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Connect iPad to piano — KlavierXML Manual</title>
+    <meta
+      name="description"
+      content="How to connect your iPad to an electric piano for KlavierXML — Lightning and USB-C paths, USB to Host, and the cables you need."
+    />
+    <link rel="canonical" href="https://klavierxml.com/manual.html" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css?v=connect1" />
+  </head>
+  <body class="page-manual">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header site-header-solid">
+      <a class="wordmark" href="index.html">Klavier<span>XML</span></a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html#musicxml">MusicXML</a>
+        <a href="index.html#get-songs">Get songs</a>
+        <a href="manual.html" aria-current="page">Manual</a>
+        <a href="references.html">References</a>
+        <a class="nav-cta" href="index.html#privacy">Privacy</a>
+      </nav>
+    </header>
+    <p class="site-disclaimer" role="note">Only for personal use</p>
+
+    <main id="main" class="manual-main">
+      <header class="legal-hero manual-hero">
+        <p class="section-kicker">Setup</p>
+        <h1 class="legal-title">Connect your iPad to the piano</h1>
+        <p class="legal-lede">
+          KlavierXML listens over USB MIDI. One cable into the piano’s
+          <strong>USB to Host</strong> port, one camera adapter on the iPad —
+          then you practice with real sheet music and real keys.
+        </p>
+      </header>
+
+      <nav class="manual-jump" aria-label="On this page">
+        <a href="#parts">Parts</a>
+        <a href="#piano-port">Piano port</a>
+        <a href="#lightning">Lightning iPad</a>
+        <a href="#usb-c">USB-C iPad</a>
+        <a href="#power">Power</a>
+      </nav>
+
+      <section class="manual-section" id="parts" aria-labelledby="parts-heading">
+        <div class="manual-section-copy">
+          <p class="section-kicker">Checklist</p>
+          <h2 id="parts-heading">What you need</h2>
+          <p>
+            Every setup uses the same piano cable. The only choice is which
+            Apple camera adapter matches your iPad’s connector.
+          </p>
+        </div>
+        <div class="parts-grid">
+          <figure class="part-card">
+            <div class="part-visual">
+              <img
+                src="images/connect/cable-usb-ab.png"
+                alt="USB Type-A to USB Type-B cable"
+                width="366"
+                height="433"
+                loading="lazy"
+              />
+            </div>
+            <figcaption>
+              <span class="part-num">01</span>
+              <strong>USB-A → USB-B cable</strong>
+              <span>Printer-style cable. A into the adapter, B into the piano.</span>
+            </figcaption>
+          </figure>
+          <figure class="part-card">
+            <div class="part-visual">
+              <img
+                src="images/connect/adapter-lightning-hub.png"
+                alt="Lightning multi-port USB camera adapter"
+                width="570"
+                height="602"
+                loading="lazy"
+              />
+            </div>
+            <figcaption>
+              <span class="part-num">02a</span>
+              <strong>Lightning camera adapter</strong>
+              <span>For Lightning iPads (through 9th generation). Prefer a 3-in-1 with USB + charging.</span>
+            </figcaption>
+          </figure>
+          <figure class="part-card">
+            <div class="part-visual">
+              <img
+                src="images/connect/adapter-usbc.png"
+                alt="USB-C to USB camera adapter with charging port"
+                width="559"
+                height="441"
+                loading="lazy"
+              />
+            </div>
+            <figcaption>
+              <span class="part-num">02b</span>
+              <strong>USB-C camera adapter</strong>
+              <span>For USB-C iPads. Look for USB-A plus a second USB-C for power.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="manual-section" id="piano-port" aria-labelledby="piano-heading">
+        <div class="manual-split">
+          <div class="manual-section-copy">
+            <p class="section-kicker">On the instrument</p>
+            <h2 id="piano-heading">Find USB to Host</h2>
+            <p>
+              On most digital pianos the port is labeled
+              <strong>USB to Host</strong> or <strong>USB B</strong>. It is a
+              square USB Type-B jack — the same shape used on many printers —
+              usually on the back panel near MIDI or other connectors.
+            </p>
+            <ol class="manual-steps">
+              <li>Power on the piano.</li>
+              <li>Plug the <strong>USB-B</strong> end of the cable into that port.</li>
+              <li>Leave the USB-A end free for the iPad adapter.</li>
+            </ol>
+          </div>
+          <figure class="manual-shot manual-shot-diagram">
+            <img
+              src="images/connect/piano-usb-host.png"
+              alt="Electric piano rear panel highlighting the USB to Host Type-B port"
+              width="829"
+              height="495"
+              loading="lazy"
+            />
+            <figcaption>USB to Host on a typical digital piano rear panel.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="manual-section path-block" id="lightning" aria-labelledby="lightning-heading">
+        <div class="path-banner">
+          <p class="section-kicker">Path A</p>
+          <h2 id="lightning-heading">Lightning iPad</h2>
+          <p>
+            iPad models through the 9th generation use Lightning. You need a
+            Lightning USB camera adapter (ideally 3-in-1 so you can charge while
+            you play) plus the USB-A → USB-B cable.
+          </p>
+        </div>
+        <div class="path-flow" aria-hidden="true">
+          <div class="path-node">
+            <div class="part-visual part-visual-sm">
+              <img src="images/connect/adapter-lightning-hub.png" alt="" width="285" height="301" loading="lazy" />
+            </div>
+            <span>Lightning adapter</span>
+          </div>
+          <span class="path-arrow">→</span>
+          <div class="path-node">
+            <div class="part-visual part-visual-sm">
+              <img src="images/connect/cable-usb-ab.png" alt="" width="183" height="216" loading="lazy" />
+            </div>
+            <span>USB-A → USB-B</span>
+          </div>
+          <span class="path-arrow">→</span>
+          <div class="path-node">
+            <div class="part-visual part-visual-sm part-visual-port">
+              <img src="images/connect/usb-b-port.png" alt="" width="160" height="120" loading="lazy" />
+            </div>
+            <span>Piano USB to Host</span>
+          </div>
+        </div>
+        <ol class="manual-steps manual-steps-wide">
+          <li>Plug the Lightning adapter into the iPad.</li>
+          <li>Plug the USB-A end of the cable into the adapter’s USB port.</li>
+          <li>Plug the USB-B end into the piano’s USB to Host port.</li>
+          <li>Open KlavierXML — the piano should appear as a MIDI device.</li>
+        </ol>
+        <p class="manual-note">
+          Example adapters (third-party):
+          <a href="https://a.co/d/0jcuz0QZ" rel="noopener noreferrer" target="_blank">Lightning 3-in-1</a>
+          ·
+          <a href="https://a.co/d/09Vxk8Lt" rel="noopener noreferrer" target="_blank">USB-A → USB-B cable</a>
+        </p>
+      </section>
+
+      <section class="manual-section path-block path-block-alt" id="usb-c" aria-labelledby="usbc-heading">
+        <div class="path-banner">
+          <p class="section-kicker">Path B</p>
+          <h2 id="usbc-heading">USB-C iPad</h2>
+          <p>
+            Newer iPads use USB-C. Use a USB-C camera adapter with a full-size
+            USB-A port (and ideally a second USB-C for charging), plus the same
+            USB-A → USB-B cable into the piano.
+          </p>
+        </div>
+        <div class="path-flow" aria-hidden="true">
+          <div class="path-node">
+            <div class="part-visual part-visual-sm">
+              <img src="images/connect/adapter-usbc.png" alt="" width="280" height="220" loading="lazy" />
+            </div>
+            <span>USB-C adapter</span>
+          </div>
+          <span class="path-arrow">→</span>
+          <div class="path-node">
+            <div class="part-visual part-visual-sm">
+              <img src="images/connect/cable-usb-ab.png" alt="" width="183" height="216" loading="lazy" />
+            </div>
+            <span>USB-A → USB-B</span>
+          </div>
+          <span class="path-arrow">→</span>
+          <div class="path-node">
+            <div class="part-visual part-visual-sm part-visual-port">
+              <img src="images/connect/usb-b-port.png" alt="" width="160" height="120" loading="lazy" />
+            </div>
+            <span>Piano USB to Host</span>
+          </div>
+        </div>
+        <ol class="manual-steps manual-steps-wide">
+          <li>Plug the USB-C adapter into the iPad.</li>
+          <li>Plug the USB-A end of the cable into the adapter.</li>
+          <li>Plug the USB-B end into the piano’s USB to Host port.</li>
+          <li>Open KlavierXML and confirm MIDI input from the piano.</li>
+        </ol>
+        <p class="manual-note">
+          Example adapter:
+          <a href="https://a.co/d/0200svWX" rel="noopener noreferrer" target="_blank">USB-C camera adapter</a>
+          · same
+          <a href="https://a.co/d/09Vxk8Lt" rel="noopener noreferrer" target="_blank">USB-A → USB-B cable</a>
+        </p>
+      </section>
+
+      <section class="manual-section" id="power" aria-labelledby="power-heading">
+        <div class="manual-split manual-split-reverse">
+          <div class="manual-section-copy">
+            <p class="section-kicker">While you practice</p>
+            <h2 id="power-heading">Keep the iPad charged</h2>
+            <p>
+              MIDI adapters draw power. A hub with a charging port lets you plug
+              in a wall adapter at the same time so the battery does not drain
+              during long practice sessions.
+            </p>
+            <ul class="manual-bullets">
+              <li>Use the Lightning or USB-C pass-through on your camera adapter.</li>
+              <li>A compact dual USB-C wall charger works well with USB-C iPads.</li>
+              <li>If the piano disconnects when you plug in power, try a powered adapter or Apple’s official camera kit.</li>
+            </ul>
+          </div>
+          <figure class="manual-shot">
+            <div class="part-visual part-visual-lg">
+              <img
+                src="images/connect/camera-adapter.png"
+                alt="Compact dual USB-C wall charger"
+                width="445"
+                height="445"
+                loading="lazy"
+              />
+            </div>
+            <figcaption>Wall power for the adapter’s charging port.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="manual-section manual-app" aria-labelledby="app-heading">
+        <div class="manual-split">
+          <figure class="manual-shot manual-shot-diagram">
+            <img
+              src="images/connect/ipad-app.png"
+              alt="KlavierXML on iPad showing score and on-screen keyboard"
+              width="638"
+              height="479"
+              loading="lazy"
+            />
+            <figcaption>KlavierXML ready once MIDI is connected.</figcaption>
+          </figure>
+          <div class="manual-section-copy">
+            <p class="section-kicker">In the app</p>
+            <h2 id="app-heading">You’re set</h2>
+            <p>
+              With the cable path complete, play a few keys. Notes should light
+              on the score and the on-screen keyboard. Import a MusicXML file
+              and start practicing — the piano is your controller.
+            </p>
+            <div class="cta-row" style="margin-top: 1.25rem">
+              <a class="btn btn-primary" href="index.html#get-songs">How to get songs</a>
+              <a class="btn btn-ghost" href="index.html#watch">Watch the app</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p class="footer-brand">KlavierXML</p>
+        <p>
+          <a href="manual.html">Manual</a>
+          ·
+          <a href="references.html">References</a>
+          · Learn piano from MusicXML · © <span id="year"></span> Rüdiger Lueg
+        </p>
+        <p class="contact-line">
+          Contact:
+          <a href="mailto:rudilueg@gmail.com">rudilueg@gmail.com</a>
+        </p>
+        <p class="footer-highlands">Highlands</p>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
